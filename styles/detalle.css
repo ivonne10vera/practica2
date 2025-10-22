@@ -1,0 +1,94 @@
+
+body {
+    font-family: Arial, sans-serif; /* Fuente por defecto */
+    margin: 0;
+    padding: 0;
+    background-color: #0a033f; /* Un gris muy claro */
+    color: #333;
+}
+
+h1, h2 {
+    color: #02182e; /* Un azul simple para los títulos */
+}
+
+/* 1. Navbar (Simple y tosca) */
+.navbar {
+    background-color: #333;
+    color: rgb(98, 44, 205);
+    padding: 10px 20px;
+    display: block; /* Para forzar un layout básico */
+    overflow: auto; /* Para que funcione con floats si se usaran */
+    border-bottom: 5px solid #ff9900; /* Borde naranja simple */
+}
+
+.navbar p {
+    float: left;
+    margin: 0;
+    font-weight: bold;
+}
+
+.navbar nav {
+    float: right;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* 2. Contenedor Principal (Centrado simple) */
+.contenedor-principal {
+    width: 80%; /* Un ancho fijo */
+    margin: 20px auto; /* Centrado */
+    padding: 20px;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1); /* Sombra muy simple */
+}
+
+/* Encabezado */
+.encabezado {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: center; /* Centrar el título y subtítulo */
+}
+
+.encabezado h1 {
+    margin-bottom: 5px;
+}
+
+/* Botón Aplicar (Estilo llamativo pero simple) */
+.boton-aplicar {
+    background-color: #1e23ad; /* Naranja llamativo */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 15px 0;
+    display: block; /* Para que ocupe todo el ancho o lo necesario */
+    width: 200px; /* Ancho fijo para el botón */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Secciones de Detalle */
+.seccion {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px dashed #eee; /* Un borde poco profesional */
+}
+
+.seccion h2 {
+    border-left: 5px solid #0d00ff; /* Borde rojo al lado del título */
+    padding-left: 10px;
+}
+
+.seccion ul {
+    list-style-type: square; /* Un estilo de lista diferente pero simple */
+    padding-left: 25px;
+}
+
+.seccion li {
+    margin-bottom: 5px;
+}

@@ -1,0 +1,63 @@
+*{margin: 0px;padding: 0px;}
+.padre{
+    background-color:rgb(5, 5, 21); ;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+
+}
+.titulo{
+    background-color: rgba(199, 175, 126, 0.64);
+    margin: 5px;
+    height: 5%;
+    color: blanchedalmond;
+}
+.titulo li{
+    display:inline ;
+    text-decoration: none;
+}
+a{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contenido{
+    background-image:url(../img-empeleos.jpg);
+    background-size:100% 100% ;
+    background-repeat: no-repeat;
+    margin: 5px;
+    height: 45%;
+    color: aliceblue;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.contenido2{
+    background-color: black;
+    margin: 5px;
+    height: 45%;
+    color:white;
+    text-align: center;
+    display: inline;
+}
+.cuadro{
+  background-color: #143d6b;
+  border-radius: 12px;
+  padding: 10px;
+  height: 100px;
+  text-align: center;
+  color: white;
+  text-align: center;
+  margin: 5%;
+  flex-direction:row-reverse;
+  display: flex;
+}
+.pie{
+    background-color: rgba(199, 175, 126, 0.64);
+    margin: 5%;
+    height: 5%;
+    text-align: center;
+
+}
+img{
+    height: 300px;
+    width: 200px;
+} 
